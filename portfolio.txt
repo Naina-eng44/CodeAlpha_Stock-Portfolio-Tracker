@@ -1,0 +1,5 @@
+Stock Portfolio Summary
+GOOGLE - Quantity: 3, Value: $405
+APPLE - Quantity: 2, Value: $360
+
+Total Investment Value: $765
